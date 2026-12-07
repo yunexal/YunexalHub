@@ -1,0 +1,17 @@
+name: YunexalHub
+version: 1.0.0
+main: com.yunexal.hub.YunexalHub
+api-version: '1.21'
+description: Lightweight hub protection, void teleport, and player visibility toggle
+commands:
+  spawn:
+    description: Повернутися на точку спавну в хабі
+    usage: /spawn
+  toggleplayers:
+    description: Приховати або показати інших гравців у хабі
+    aliases: [hideplayers, players]
+    usage: /toggleplayers
+permissions:
+  yunexalhub.admin:
+    description: Дозволяє обходити захист хабу в креативі
+    default: op
